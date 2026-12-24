@@ -41,7 +41,9 @@ rsync                       # remote and local file copying tool
 gum                         # tui tool
 nmap                        # network mapping tool
 reflector                   # arch mirror configuration
-cups                        # printing
+cups                        # printer management
+avahi-daemon                # printer discovery
+nss-mdns                    # printer ip resolution
 
 # ------------------------------------ gui -------------------------------------
 # hyprland environment
