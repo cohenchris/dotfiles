@@ -40,7 +40,8 @@ rclone                      # cloud storage connector
 rsync                       # remote and local file copying tool
 gum                         # tui tool
 nmap                        # network mapping tool
-reflector                   # Arch mirror configuration
+reflector                   # arch mirror configuration
+cups                        # printing
 
 # ------------------------------------ gui -------------------------------------
 # hyprland environment
